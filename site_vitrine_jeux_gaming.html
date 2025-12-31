@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gaming World – Univers Gaming</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(180deg, #020617, #0f172a);
+      color: #e5e7eb;
+    }
+    header {
+      background: linear-gradient(90deg, #2563eb, #7c3aed);
+      padding: 70px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 3rem;
+      font-weight: 700;
+    }
+    header p {
+      margin-top: 15px;
+      font-size: 1.2rem;
+      opacity: 0.9;
+    }
+    nav {
+      background-color: #020617;
+      padding: 15px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    nav a {
+      color: #38bdf8;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    nav a:hover { text-decoration: underline; }
+    section {
+      padding: 60px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+    h2 {
+      text-align: center;
+      font-size: 2.2rem;
+      margin-bottom: 40px;
+    }
+    .games {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+    .card {
+      background: linear-gradient(180deg, #1e293b, #020617);
+      border-radius: 20px;
+      padding: 25px;
+      box-shadow: 0 20px 30px rgba(0,0,0,0.4);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-8px) scale(1.02);
+      box-shadow: 0 30px 40px rgba(0,0,0,0.6);
+    }
+    .card h3 {
+      margin-top: 0;
+      color: #38bdf8;
+      font-size: 1.4rem;
+    }
+    .card p {
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 10px 20px;
+      background: linear-gradient(90deg, #38bdf8, #7c3aed);
+      color: white;
+      border-radius: 30px;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+    .btn:hover { opacity: 0.9; }
+    footer {
+      background-color: #020617;
+      text-align: center;
+      padding: 30px 15px;
+      font-size: 0.9rem;
+      color: #9ca3af;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Gaming World</h1>
+  <p>Le meilleur des jeux vidéo – action, compétition et fun</p>
+</header>
+
+<nav>
+  <a href="#jeux">Jeux</a>
+  <a href="#about">Pourquoi jouer ?</a>
+</nav>
+
+<section id="jeux">
+  <h2>Jeux incontournables</h2>
+  <div class="games">
+
+    <div class="card">
+      <a href="https://www.roblox.com/download" target="_blank">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Roblox_Logo_2022.jpg" alt="Roblox logo" style="width:100%;border-radius:12px;margin-bottom:15px;">
+      </a>
+      <h3>Roblox</h3>
+      <p>Plateforme de jeux en ligne permettant de créer et jouer à des millions d'expériences uniques créées par la communauté.</p>
+      <p><strong>Pourquoi y jouer ?</strong> Créativité, multijoueur, liberté totale.</p>
+      <a class="btn" href="https://www.roblox.com" target="_blank">Jouer</a>
+    </div>
+
+    <div class="card">
+      <a href="https://www.fortnite.com/download" target="_blank">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/0/0e/FortniteLogo.svg" alt="Fortnite logo" style="width:100%;border-radius:12px;margin-bottom:15px;background:white;padding:10px;">
+      </a>
+      <h3>Fortnite</h3>
+      <p>Battle royale mondialement connu mêlant tir, construction et événements spectaculaires.</p>
+      <p><strong>Pourquoi y jouer ?</strong> Gameplay dynamique, saisons, e-sport.</p>
+      <a class="btn" href="https://www.fortnite.com" target="_blank">Jouer</a>
+    </div>
+
+    <div class="card">
+      <a href="https://playvalorant.com/fr-fr/download/" target="_blank">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/f/fc/Valorant_logo_-_pink_color_version.svg" alt="Valorant logo" style="width:100%;border-radius:12px;margin-bottom:15px;background:white;padding:10px;">
+      </a>
+      <h3>Valorant</h3>
+      <p>FPS tactique compétitif où précision et stratégie d'équipe sont essentielles.</p>
+      <p><strong>Pourquoi y jouer ?</strong> Compétition, stratégie, classement.</p>
+      <a class="btn" href="https://playvalorant.com" target="_blank">Jouer</a>
+    </div>
+
+    <div class="card">
+      <a href="https://www.rockstargames.com/gta-v" target="_blank">
+        <img src="https://upload.wikimedia.org/wikipedia/en/a/a7/GTA_V_Logo.svg" alt="GTA V logo" style="width:100%;border-radius:12px;margin-bottom:15px;background:white;padding:10px;">
+      </a>
+      <h3>GTA V</h3>
+      <p>Jeu en monde ouvert réaliste offrant une histoire immersive et un mode en ligne très actif.</p>
+      <p><strong>Pourquoi y jouer ?</strong> Liberté, action, GTA Online.</p>
+      <a class="btn" href="https://www.rockstargames.com/gta-v" target="_blank">Jouer</a>
+    </div>
+
+    <div class="card">
+      <a href="https://www.callofduty.com/warzone/download" target="_blank">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/8/8f/Call_of_Duty_Warzone_Logo.svg" alt="Warzone logo" style="width:100%;border-radius:12px;margin-bottom:15px;background:white;padding:10px;">
+      </a>
+      <h3>Warzone</h3>
+      <p>Battle royale réaliste et intense issu de la licence Call of Duty.</p>
+      <p><strong>Pourquoi y jouer ?</strong> Action rapide, teamwork.</p>
+      <a class="btn" href="https://www.callofduty.com/warzone" target="_blank">Jouer</a>
+    </div>
+
+    <div class="card">
+      <a href="https://supercell.com/en/games/brawlstars/" target="_blank">
+        <img src="https://upload.wikimedia.org/wikipedia/en/9/9a/Brawl_Stars_logo.png" alt="Brawl Stars logo" style="width:100%;border-radius:12px;margin-bottom:15px;">
+      </a>
+      <h3>Brawl Stars</h3>
+      <p>Jeu mobile fun et rapide en combats multijoueurs 3v3.</p>
+      <p><strong>Pourquoi y jouer ?</strong> Fun immédiat, compétitif, mobile.</p>
+      <a class="btn" href="https://supercell.com/en/games/brawlstars/" target="_blank">Jouer</a>
+    </div>
+
+  </div>
+</section>
+
+<section id="about">
+  <h2>Pourquoi jouer aux jeux vidéo ?</h2>
+  <p style="text-align:center; max-width:800px; margin:auto; font-size:1rem; line-height:1.7;">
+    Les jeux vidéo développent la réflexion, la coordination, l'esprit d'équipe et offrent un divertissement unique. Ils rassemblent des millions de joueurs à travers le monde et créent de véritables communautés.
+  </p>
+</section>
+
+<footer>
+  <p>© 2025 Gaming World – Site vitrine gaming</p>
+</footer>
+
+</body>
+</html>
